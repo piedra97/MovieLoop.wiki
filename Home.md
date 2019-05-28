@@ -1,4 +1,4 @@
-### MovieLoop.  
+### MovieLoop
 
 MovieLoop is the name of an android application written in Kotlin.
 The main goal of this project is to help users to organize their films and tv shows easily, to express his opinion rating a movie/tv show or review it.
