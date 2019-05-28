@@ -12,6 +12,8 @@ This application is a good example of a project using The Movie Database Api.
 
 Here we can find examples of the different application's screens:
 
+
+
 <img width="301" alt="Captura de pantalla 2019-05-28 a las 11 36 10" src="https://user-images.githubusercontent.com/43856037/58468144-4dd05d80-813d-11e9-99aa-92bf90364dd5.png">
 
 <img width="418" alt="Captura de pantalla 2019-05-28 a las 11 37 11" src="https://user-images.githubusercontent.com/43856037/58468151-532da800-813d-11e9-8435-563aa5eb595c.png">
