@@ -1,5 +1,5 @@
 
-![movie-icon-15157](https://user-images.githubusercontent.com/43856037/58467198-7d7e6600-813b-11e9-82b3-84663592a50a.png)
+![ic_launcher](https://user-images.githubusercontent.com/43856037/58467418-e665de00-813b-11e9-9d0c-62fe4fd8e7cb.png)
 
 ### MovieLoop
 
