@@ -1,3 +1,6 @@
+
+![movie-icon-15157](https://user-images.githubusercontent.com/43856037/58467198-7d7e6600-813b-11e9-82b3-84663592a50a.png)
+
 ### MovieLoop
 
 MovieLoop is the name of an android application written in Kotlin.
@@ -7,4 +10,3 @@ Each movie or tv show has a very detailed page with information of different ele
 This application is a good example of a project using The Movie Database Api.
 
 Here we can find examples of the different application's screens:
-
