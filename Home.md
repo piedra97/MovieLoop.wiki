@@ -1,6 +1,8 @@
 
 
-### MovieLoop   ![ic_launcher](https://user-images.githubusercontent.com/43856037/58467418-e665de00-813b-11e9-9d0c-62fe4fd8e7cb.png)
+### MovieLoop   
+
+![ic_launcher](https://user-images.githubusercontent.com/43856037/58467418-e665de00-813b-11e9-9d0c-62fe4fd8e7cb.png)
 
 MovieLoop is the name of an android application written in Kotlin.
 The main goal of this project is to help users to organize their films and tv shows easily, to express his opinion rating a movie/tv show or review it.
